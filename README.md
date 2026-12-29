@@ -39,14 +39,14 @@ The system updates its readings, LEDs, buzzers and dashboard in a loop, with a 2
 
 The tests used a lowered threshold of 27 °C so that an emergency could be triggered safely.
 
-The left column has photos of the working prototype during each test, with the readings it sent to the phone. The right column shows the same LED states on the 3D model.
+The left column has screenshots of the live dashboard that the prototype sent to a phone over Bluetooth during each test. The right column shows the matching LED states on the 3D model.
 
 | Test and recorded readings | LED states (3D model render) |
 |---|---|
-| **Normal**<br>A 26 °C, B 26 °C, C 26 °C, D 26 °C<br>Status: ALL CLEAR<br><br>![Prototype with every zone and both exits green](docs/images/photo-normal.jpg) | ![All zones and both exits green](docs/images/test-normal.jpg) |
-| **Fire in Zone A**<br>A 29 °C, B 26 °C, C 26 °C, D 26 °C<br>Both exits stay open<br><br>![Prototype with Zone A red and the rest green](docs/images/photo-zone-a.jpg) | ![Zone A red, other zones and both exits green](docs/images/test-zone-a.jpg) |
-| **Fire in Zones A and C**<br>A 28 °C, B 26 °C, C 28 °C, D 26 °C<br>Upper exit blocked, use the lower exit<br><br>![Prototype with Zones A and C and the upper exit red](docs/images/photo-zones-a-c.jpg) | ![Zones A and C and the upper exit red, the rest green](docs/images/test-zones-a-c.jpg) |
-| **Sensor fault in Zone C**<br>Sensor unplugged<br>Status: SENSOR FAULT, both exits stay open<br><br>![Prototype with Zone C red after its sensor was unplugged](docs/images/photo-sensor-fault.jpg) | ![Zone C red with its sensor plug removed, the rest green](docs/images/test-sensor-fault.jpg) |
+| **Normal**<br>A 26 °C, B 26 °C, C 26 °C, D 26 °C<br>Status: ALL CLEAR<br><br><img src="docs/images/dashboard-normal.jpg" alt="Phone dashboard: all zones safe, status ALL CLEAR" width="300"> | <img src="docs/images/test-normal.jpg" alt="All zones and both exits green" width="460"> |
+| **Fire in Zone A**<br>A 29 °C, B 26 °C, C 26 °C, D 26 °C<br>Both exits stay open<br><br><img src="docs/images/dashboard-zone-a.jpg" alt="Phone dashboard: Zone A in danger at 29 C, both exits safe" width="300"> | <img src="docs/images/test-zone-a.jpg" alt="Zone A red, other zones and both exits green" width="460"> |
+| **Fire in Zones A and C**<br>A 28 °C, B 26 °C, C 28 °C, D 26 °C<br>Upper exit blocked, use the lower exit<br><br><img src="docs/images/dashboard-zones-a-c.jpg" alt="Phone dashboard: Zones A and C in danger, upper exit blocked" width="300"> | <img src="docs/images/test-zones-a-c.jpg" alt="Zones A and C and the upper exit red, the rest green" width="460"> |
+| **Sensor fault in Zone C**<br>Sensor unplugged<br>Status: SENSOR FAULT, both exits stay open<br><br><img src="docs/images/dashboard-sensor-fault.jpg" alt="Phone dashboard: sensor fault in Zone C" width="300"> | <img src="docs/images/test-sensor-fault.jpg" alt="Zone C red with its sensor plug removed, the rest green" width="460"> |
 
 ## Hardware
 
