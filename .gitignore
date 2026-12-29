@@ -1,0 +1,13 @@
+# Mbed / Keil Studio build output and fetched libraries
+BUILD/
+cmake_build/
+.mbed
+mbed-os/
+dht/
+compile_commands.json
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
