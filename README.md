@@ -6,9 +6,9 @@ An embedded C++ prototype that monitors four building zones, raises an alarm whe
 
 *3D model render. The enclosure is my own Creo design; the electronics are shown at typical sizes, and the wiring, STM32 board and Bluetooth module are left out.*
 
-![Photo of the working prototype, seen from above](docs/images/prototype-layout.jpg)
+![Top view of the 3D model](docs/images/model-render-top.jpg)
 
-*The working prototype. Zone labels and exit signs were added to the photo.*
+*3D model render, top view, all zones safe.*
 
 ## Features
 
@@ -33,22 +33,20 @@ The building has Zones A and B on the left, C and D on the right, and a corridor
 | A and C, with or without one more zone | **Blocked** | Safe | Lower exit |
 | B and D, with or without one more zone | Safe | **Blocked** | Upper exit |
 
-![Render of a fire in Zones A and C, with the upper exit showing red and the lower exit green](docs/images/model-render-fire-a-c.jpg)
-
-*3D model render of a fire in Zones A and C: the upper exit is blocked and the lower exit stays open.*
-
 The system updates its readings, LEDs, buzzers and dashboard in a loop, with a 2-second wait between cycles.
 
 ## Test results
 
 The tests used a lowered threshold of 27 °C so that an emergency could be triggered safely.
 
-| Test | Result |
+The pictures are 3D model renders that show the LED states in each test. The readings are the ones the prototype sent to the phone during testing.
+
+| Test and recorded readings | LED states (3D model render) |
 |---|---|
-| **Normal**: all zones safe | ![Normal monitoring](docs/images/test-normal.jpg) |
-| **Fire in Zone A**: both exits stay open | ![Fire in Zone A](docs/images/test-zone-a.jpg) |
-| **Fire in Zones A and C**: upper exit blocked | ![Fire in Zones A and C](docs/images/test-zones-a-c.jpg) |
-| **Sensor fault in Zone C**: sensor disconnected | ![Sensor fault in Zone C](docs/images/test-sensor-fault.jpg) |
+| **Normal**<br>A 26 °C, B 26 °C, C 26 °C, D 26 °C<br>Status: ALL CLEAR | ![All zones and both exits green](docs/images/test-normal.jpg) |
+| **Fire in Zone A**<br>A 29 °C, B 26 °C, C 26 °C, D 26 °C<br>Both exits stay open | ![Zone A red, other zones and both exits green](docs/images/test-zone-a.jpg) |
+| **Fire in Zones A and C**<br>A 28 °C, B 26 °C, C 28 °C, D 26 °C<br>Upper exit blocked, use the lower exit | ![Zones A and C and the upper exit red, the rest green](docs/images/test-zones-a-c.jpg) |
+| **Sensor fault in Zone C**<br>Sensor unplugged<br>Status: SENSOR FAULT, both exits stay open | ![Zone C red with its sensor plug removed, the rest green](docs/images/test-sensor-fault.jpg) |
 
 ## Hardware
 
@@ -97,11 +95,7 @@ The Proteus drawing shows an HC-05 because Proteus has no HM-10 model. The proto
 ![UML class diagram](docs/images/uml-class-diagram.jpg)
 
 <details>
-<summary>More diagrams: layout, system block, state and flowchart</summary>
-
-![Top view of the 3D model](docs/images/model-render-top.jpg)
-
-*3D model render, top view, all zones safe.*
+<summary>More diagrams: system block, state and flowchart</summary>
 
 ![System block diagram](docs/images/system-block-diagram.jpg)
 
