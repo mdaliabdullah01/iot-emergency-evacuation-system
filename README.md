@@ -2,7 +2,13 @@
 
 An embedded C++ prototype that monitors four building zones, raises an alarm when a zone overheats or a sensor fails, and directs people to a safe fire exit. It runs on an STM32 Nucleo-F401RE with Mbed OS and sends a live status dashboard to a phone over Bluetooth.
 
-![Prototype building with four zones and two fire exits](docs/images/prototype-layout.jpg)
+![3D model of the building with four zones and two fire exits](docs/images/model-render.jpg)
+
+*3D model render. The enclosure is my own Creo design; the electronics are shown at typical sizes, and the wiring, STM32 board and Bluetooth module are left out.*
+
+![Photo of the working prototype, seen from above](docs/images/prototype-layout.jpg)
+
+*The working prototype. Zone labels and exit signs were added to the photo.*
 
 ## Features
 
@@ -26,6 +32,10 @@ The building has Zones A and B on the left, C and D on the right, and a corridor
 | A and D, or B and C | Safe | Safe | Either exit |
 | A and C, with or without one more zone | **Blocked** | Safe | Lower exit |
 | B and D, with or without one more zone | Safe | **Blocked** | Upper exit |
+
+![Render of a fire in Zones A and C, with the upper exit showing red and the lower exit green](docs/images/model-render-fire-a-c.jpg)
+
+*3D model render of a fire in Zones A and C: the upper exit is blocked and the lower exit stays open.*
 
 The system updates its readings, LEDs, buzzers and dashboard in a loop, with a 2-second wait between cycles.
 
@@ -87,7 +97,11 @@ The Proteus drawing shows an HC-05 because Proteus has no HM-10 model. The proto
 ![UML class diagram](docs/images/uml-class-diagram.jpg)
 
 <details>
-<summary>More diagrams: system block, state and flowchart</summary>
+<summary>More diagrams: layout, system block, state and flowchart</summary>
+
+![Top view of the 3D model](docs/images/model-render-top.jpg)
+
+*3D model render, top view, all zones safe.*
 
 ![System block diagram](docs/images/system-block-diagram.jpg)
 
