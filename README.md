@@ -39,14 +39,14 @@ The system updates its readings, LEDs, buzzers and dashboard in a loop, with a 2
 
 The tests used a lowered threshold of 27 °C so that an emergency could be triggered safely.
 
-The pictures are 3D model renders that show the LED states in each test. The readings are the ones the prototype sent to the phone during testing.
+The left column has photos of the working prototype during each test, with the readings it sent to the phone. The right column shows the same LED states on the 3D model.
 
 | Test and recorded readings | LED states (3D model render) |
 |---|---|
-| **Normal**<br>A 26 °C, B 26 °C, C 26 °C, D 26 °C<br>Status: ALL CLEAR | ![All zones and both exits green](docs/images/test-normal.jpg) |
-| **Fire in Zone A**<br>A 29 °C, B 26 °C, C 26 °C, D 26 °C<br>Both exits stay open | ![Zone A red, other zones and both exits green](docs/images/test-zone-a.jpg) |
-| **Fire in Zones A and C**<br>A 28 °C, B 26 °C, C 28 °C, D 26 °C<br>Upper exit blocked, use the lower exit | ![Zones A and C and the upper exit red, the rest green](docs/images/test-zones-a-c.jpg) |
-| **Sensor fault in Zone C**<br>Sensor unplugged<br>Status: SENSOR FAULT, both exits stay open | ![Zone C red with its sensor plug removed, the rest green](docs/images/test-sensor-fault.jpg) |
+| **Normal**<br>A 26 °C, B 26 °C, C 26 °C, D 26 °C<br>Status: ALL CLEAR<br><br>![Prototype with every zone and both exits green](docs/images/photo-normal.jpg) | ![All zones and both exits green](docs/images/test-normal.jpg) |
+| **Fire in Zone A**<br>A 29 °C, B 26 °C, C 26 °C, D 26 °C<br>Both exits stay open<br><br>![Prototype with Zone A red and the rest green](docs/images/photo-zone-a.jpg) | ![Zone A red, other zones and both exits green](docs/images/test-zone-a.jpg) |
+| **Fire in Zones A and C**<br>A 28 °C, B 26 °C, C 28 °C, D 26 °C<br>Upper exit blocked, use the lower exit<br><br>![Prototype with Zones A and C and the upper exit red](docs/images/photo-zones-a-c.jpg) | ![Zones A and C and the upper exit red, the rest green](docs/images/test-zones-a-c.jpg) |
+| **Sensor fault in Zone C**<br>Sensor unplugged<br>Status: SENSOR FAULT, both exits stay open<br><br>![Prototype with Zone C red after its sensor was unplugged](docs/images/photo-sensor-fault.jpg) | ![Zone C red with its sensor plug removed, the rest green](docs/images/test-sensor-fault.jpg) |
 
 ## Hardware
 
